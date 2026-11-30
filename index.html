@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ulya — TaskTracker</title>
+
+  <meta name="description" content="Personal portfolio Ulya, Informatics Engineering student exploring web development, mobile applications, and technology.">
+
+  <meta property="og:title" content="Ulya — TaskTracker">
+  <meta property="og:description" content="Personal portfolio and learning journey of Ulya.">
+  <meta property="og:image" content="foto-profil.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            grotesk: ['"Space Grotesk"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-[#FAFAFD] text-[#0F172A] font-sans min-h-screen relative overflow-x-hidden selection:bg-pink-500 selection:text-white" style="background-image: radial-gradient(at 10% 15%, rgba(236, 72, 153, 0.12) 0px, transparent 55%), radial-gradient(at 85% 85%, rgba(59, 130, 246, 0.12) 0px, transparent 55%), radial-gradient(at 50% 50%, rgba(139, 92, 246, 0.08) 0px, transparent 65%); background-attachment: fixed;">
+
+  <!-- Decorative Blobs -->
+  <div class="fixed -top-[50px] -left-[50px] w-[350px] h-[350px] rounded-full blur-[90px] -z-10 pointer-events-none opacity-25 bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] animate-pulse"></div>
+  <div class="fixed -bottom-[100px] -right-[50px] w-[400px] h-[400px] rounded-full blur-[90px] -z-10 pointer-events-none opacity-20 bg-gradient-to-br from-[#3B82F6] to-[#8B5CF6]"></div>
+
+  <!-- =========================
+        HEADER & NAVIGATION
+  ========================== -->
+  <header class="w-full max-w-[1200px] mx-auto px-6 md:px-10 py-6 flex justify-between items-center relative z-50">
+
+    <a href="index.html" class="font-grotesk text-[26px] font-extrabold bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] bg-clip-text text-transparent no-underline">
+      TaskTracker
+    </a>
+
+    <!-- Hamburger Toggle Input & Label -->
+    <input type="checkbox" id="nav-toggle" class="peer hidden">
+    <label for="nav-toggle" class="md:hidden flex flex-col justify-center gap-1.5 w-[30px] h-[30px] cursor-pointer z-50" aria-label="Buka menu">
+      <span class="block w-full h-[3px] rounded bg-[#0F172A] transition-all duration-300 peer-checked:translate-y-[9px] peer-checked:rotate-45"></span>
+      <span class="block w-full h-[3px] rounded bg-[#0F172A] transition-all duration-300 peer-checked:opacity-0"></span>
+      <span class="block w-full h-[3px] rounded bg-[#0F172A] transition-all duration-300 peer-checked:-translate-y-[9px] peer-checked:-rotate-45"></span>
+    </label>
+
+    <!-- Navigation Menu -->
+    <nav class="absolute md:relative top-full left-0 w-full md:w-auto bg-white/95 md:bg-transparent backdrop-blur-md md:backdrop-blur-none shadow-lg md:shadow-none border-b-2 md:border-b-0 border-[#8B5CF6] max-h-0 md:max-h-none overflow-hidden transition-all duration-300 peer-checked:max-h-[250px] z-40">
+      <ul class="flex flex-col md:flex-row items-center py-5 md:py-0 gap-4 md:gap-6 list-none">
+        <li>
+          <a href="#beranda" class="block text-[#0F172A] hover:text-[#EC4899] font-semibold text-[15px] transition-colors duration-200 text-pink-600">
+            Home
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="block text-[#0F172A] hover:text-[#EC4899] font-semibold text-[15px] transition-colors duration-200">
+            About
+          </a>
+        </li>
+        <li>
+          <a href="#matkul" class="block text-[#0F172A] hover:text-[#EC4899] font-semibold text-[15px] transition-colors duration-200">
+            Course
+          </a>
+        </li>
+        <li>
+          <a href="#kontak" class="block text-[#0F172A] hover:text-[#EC4899] font-semibold text-[15px] transition-colors duration-200">
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="overflow-visible">
+
+    <!-- =========================
+          HOME / HERO
+    ========================== -->
+    <section id="beranda" class="w-full max-w-[1200px] mx-auto px-6 md:px-[8%] pt-[30px] pb-20 min-h-[calc(100vh-90px)] grid grid-cols-1 md:grid-cols-[1.05fr_0.95fr] items-center gap-10 md:gap-20 relative overflow-hidden">
+
+      <!-- LEFT CONTENT -->
+      <div class="max-w-[650px] text-center md:text-left">
+
+        <span class="inline-block mb-5 text-[12px] font-bold tracking-[2px] text-[#a05ac7]">
+          INFORMATICS ENGINEERING
+        </span>
+
+        <h1 class="m-0 mb-7 font-grotesk text-[clamp(42px,6vw,82px)] leading-[1.02] tracking-[-3px] text-[#17172b]">
+          Hi, I'm
+          <span class="text-[#EC4899]">Ulya.</span>
+        </h1>
+
+        <p class="max-w-[570px] mx-auto md:mx-0 mb-[34px] text-[17px] font-medium leading-[1.8] text-[#66677c]">
+          A personal space to keep track of assignments, projects, courses, and my learning progress
+        </p>
+
+        <div class="flex items-center justify-center md:justify-start gap-3.5 mb-[55px] flex-wrap">
+          <a href="about.html" class="inline-flex items-center justify-center min-h-[48px] px-[22px] py-[13px] rounded-[10px] text-[14px] font-semibold text-white bg-[#EC4899] shadow-[0_8px_20px_rgba(236,72,153,0.25)] hover:-translate-y-0.5 hover:shadow-[0_12px_25px_rgba(223,74,156,0.25)] transition-all duration-250">
+            About Me
+          </a>
+          <a href="#matkul" class="inline-flex items-center justify-center min-h-[48px] px-[22px] py-[13px] rounded-[10px] text-[14px] font-semibold text-[#55566b] bg-white/70 border border-[rgba(150,150,170,0.25)] hover:bg-white hover:-translate-y-0.5 transition-all duration-250">
+            View Course →
+          </a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT VISUAL -->
+      <div class="relative flex justify-center items-center">
+
+        <div class="w-full max-w-[390px] p-4 bg-white/78 border border-[rgba(139,104,255,0.25)] rounded-[22px] shadow-[0_25px_60px_rgba(95,83,150,0.12)] backdrop-blur-[12px]">
+
+          <div class="flex justify-between px-[5px] pt-[5px] pb-[15px] text-[10px] font-bold tracking-[1.5px] text-[#9696a8]">
+            <span>01 / ACADEMIC ARCHIVE</span>
+            <span>2026</span>
+          </div>
+
+          <div class="h-full min-h-[470px] bg-[rgba(245,245,250,0.85)] rounded-[18px] p-10 flex flex-col justify-center relative overflow-hidden">
+            <span class="absolute -right-[25px] -top-[45px] font-grotesk text-[220px] font-extrabold leading-1 opacity-[0.04]">05</span>
+            <span class="text-[13px] font-bold tracking-[0.16em] text-[#9a98aa] mb-2.5">
+              SEMESTER
+            </span>
+            <strong class="font-grotesk text-[100px] leading-[0.95] font-extrabold text-[#151528]">
+              05
+            </strong>
+            <div class="w-full h-[1px] bg-[rgba(120,115,150,0.18)] my-[35px]"></div>
+            <div class="flex flex-col gap-3">
+              <span class="font-grotesk text-[18px] font-bold tracking-[0.04em] text-[#d83d91]">TASK TRACKER</span>
+              <span class="text-[14px] text-[#77758a]">09 Courses</span>
+              <span class="text-[14px] text-[#77758a]">Academic Archive</span>
+            </div>
+          </div>
+
+          <div class="flex justify-between items-center pt-[17px] px-[5px] pb-[5px]">
+            <div>
+              <h3 class="m-0 mb-1 font-grotesk text-[20px] text-[#252539]">Ulya</h3>
+              <p class="m-0 text-[12px] text-[#8a8b9d]">Informatics Engineering</p>
+            </div>
+            <span class="w-[9px] h-[9px] rounded-full bg-[#EC4899] shadow-[0_0_0_5px_rgba(223,74,156,0.10)]"></span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================
+          COURSE
+    ========================== -->
+    <section id="matkul" class="w-full max-w-[1000px] mx-auto px-6 md:px-10 pb-16">
+
+      <h2 class="font-grotesk text-center text-[36px] font-extrabold bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] bg-clip-text text-transparent my-2 mb-8">
+        Courses
+      </h2>
+
+      <div class="w-full overflow-x-auto touch-pan-x">
+        <table class="w-full min-w-[480px] border-collapse bg-white rounded-2xl overflow-hidden shadow-[0_10px_30px_rgba(139,92,246,0.12)] border-2 border-[#8B5CF6]">
+
+          <thead>
+            <tr>
+              <th class="p-[14px_18px] text-left text-[14.5px] bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] text-white font-grotesk font-bold">No</th>
+              <th class="p-[14px_18px] text-left text-[14.5px] bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] text-white font-grotesk font-bold">Topik / Tugas</th>
+              <th class="p-[14px_18px] text-left text-[14.5px] bg-gradient-to-br from-[#EC4899] to-[#8B5CF6] text-white font-grotesk font-bold">Aplikasi</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="even:bg-[rgba(139,92,246,0.05)] hover:bg-[rgba(236,72,153,0.08)] transition-colors">
+              <td class="p-[14px_18px] text-left text-[14.5px]">1</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">Git, npm, TypeScript, dan Vite</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">
+                <a href="https://academicplanner-pied.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-[#EC4899] font-semibold hover:underline">
+                  Academic Planner
+                </a>
+              </td>
+            </tr>
+            <tr class="even:bg-[rgba(139,92,246,0.05)] hover:bg-[rgba(236,72,153,0.08)] transition-colors">
+              <td class="p-[14px_18px] text-left text-[14.5px]">2</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">Component-Based UI Development with React</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">
+                <a href="https://nusantara-catalog.vercel.app" target="_blank" rel="noopener noreferrer" class="text-[#EC4899] font-semibold hover:underline">
+                  Nusantara Catalog
+                </a>
+              </td>
+            </tr>
+            <tr class="even:bg-[rgba(139,92,246,0.05)] hover:bg-[rgba(236,72,153,0.08)] transition-colors">
+              <td class="p-[14px_18px] text-left text-[14.5px]">3</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">React Routing, State Management, Data Fetching, dan Application Architecture</td>
+              <td class="p-[14px_18px] text-left text-[14.5px]">
+                <a href="https://cinelist-theta.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-[#EC4899] font-semibold hover:underline">
+                  CineList
+                </a>
+              </td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+
+    </section>
+
+  <!-- =========================
+        FOOTER / CONTACT
+  ========================== -->
+  <footer id="kontak" class="w-full max-w-[1200px] mx-auto px-6 md:px-10 pt-8 pb-10 text-center text-[#64748B] text-[14px] relative">
+    <p class="mb-2">
+      Let's connect through
+      <a href="https://github.com/UlyaMutiara" target="_blank" rel="noopener" class="text-[#EC4899] font-bold hover:underline">
+        GitHub
+      </a>
+      and explore what I'm building.
+    </p>
+    <p>&copy; 2026 Ulya — Informatics Engineering</p>
+  </footer>
+
+</body>
+</html>
